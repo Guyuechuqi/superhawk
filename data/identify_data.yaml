@@ -1,0 +1,19 @@
+-
+  epic: superhawk项目
+  feature: 识别模块
+  story: 识别验证码
+  title: 验证码识别成功
+  request:
+    method: post
+    url: /Upload/Processing.php
+    data:
+      user: username
+      pass: password
+      soft_id: ${soft_id}
+      codetype: 1004
+    files:
+      userfile: screenshot.png
+  extract: null
+  validator:
+    equals:
+      "验证码识别成功37gt": [ $.pic_str, 37gt ]

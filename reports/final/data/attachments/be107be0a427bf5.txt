@@ -1,0 +1,3 @@
+INFO     root:models_util.py:35 对数据进行校验、清洗：{'epic': 'superhawk项目', 'feature': '识别模块', 'story': '识别验证码', 'title': '验证码识别成功', 'request': {'method': 'post', 'url': '/Upload/Processing.php', 'data': {'user': 'chenjohn', 'pass': '8hc12qpi', 'soft_id': '970828', 'codetype': 1004}, 'files': {'userfile': 'screenshot.png'}}, 'extract': None, 'validator': {'equals': {'验证码识别成功37gt': ['$.pic_str', '37gt']}}}
+INFO     root:requests_util.py:29 向https://upload.chaojiying.net/Upload/Processing.php发送post请求，请求参数为params=None，data={'user': 'chenjohn', 'pass': '8hc12qpi', 'soft_id': '970828', 'codetype': 1004}，json=None，files={'userfile': 'screenshot.png'}
+INFO     root:assert_util.py:28 正在进行断言：验证码识别成功37gt，期望值：37gt

@@ -1,0 +1,5 @@
+INFO     root:requests_util.py:29 向https://www.chaojiying.com/user/login发送post请求，请求参数为params=None，data={'user': 'chenjohn', 'pass': '8hc12qpi', 'act': 1}，json=None，files=None
+INFO     root:models_util.py:35 对数据进行校验、清洗：{'epic': 'superhawk项目', 'feature': '用户数据模块', 'story': '获取softid信息', 'title': '提取成功', 'request': {'method': 'get', 'url': '/user/mysoft/'}, 'extract': {'soft_id': ['text', '<td width="38%" bgcolor="#FFFFFF">(.*?)</td>', 0]}, 'validator': {'contains': {"响应体中包含'软件ID'": ['text', '970828']}}}
+INFO     root:requests_util.py:29 向https://www.chaojiying.com/user/mysoft/发送get请求，请求参数为params=None，data=None，json=None，files=None
+INFO     root:api_executor.py:20 提取到变量soft_id的值为970828
+INFO     root:assert_util.py:28 正在进行断言：响应体中包含'软件ID'，期望值：970828

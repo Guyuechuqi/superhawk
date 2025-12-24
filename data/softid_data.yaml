@@ -1,0 +1,13 @@
+-
+  epic: superhawk项目
+  feature: 用户数据模块
+  story: 获取softid信息
+  title: 提取成功
+  request:
+    method: get
+    url: /user/mysoft/
+  extract:
+    soft_id: [text, '<td width="38%" bgcolor="#FFFFFF">(.*?)</td>', 0]
+  validator:
+    contains:
+      "响应体中包含'软件ID'": [text, "970828"]

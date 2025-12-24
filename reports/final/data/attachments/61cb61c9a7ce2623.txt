@@ -1,0 +1,4 @@
+INFO     root:models_util.py:35 对数据进行校验、清洗：{'epic': 'superhawk项目', 'feature': '登录模块', 'story': '用户登录', 'title': '登录成功', 'request': {'method': 'post', 'url': '/user/login/', 'data': {'user': 'chenjohn', 'pass': '8hc12qpi', 'act': 1}}, 'extract': None, 'validator': {'equals': {'响应状态码为200': ['status_code', 200]}, 'contains': {"响应体中包含'软件ID'": ['text', '软件ID']}}}
+INFO     root:requests_util.py:29 向https://www.chaojiying.com/user/login/发送post请求，请求参数为params=None，data={'user': 'chenjohn', 'pass': '8hc12qpi', 'act': 1}，json=None，files=None
+INFO     root:assert_util.py:28 正在进行断言：响应状态码为200，期望值：200
+INFO     root:assert_util.py:28 正在进行断言：响应体中包含'软件ID'，期望值：软件ID

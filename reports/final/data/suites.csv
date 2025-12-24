@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","30","提取成功","testcases","Thu Dec 25 00:06:23 CST 2025","passed","Thu Dec 25 00:06:23 CST 2025","TestSoftId","test_soft_id","",""
+"","263","登录失败-密码错误","testcases","Thu Dec 25 00:06:23 CST 2025","passed","Thu Dec 25 00:06:23 CST 2025","TestLogin","test_login","",""
+"","351","验证码识别成功","testcases","Thu Dec 25 00:06:23 CST 2025","passed","Thu Dec 25 00:06:23 CST 2025","TestIdentify","test_identify","",""
+"","1360","登录成功","testcases","Thu Dec 25 00:06:21 CST 2025","passed","Thu Dec 25 00:06:23 CST 2025","TestLogin","test_login","",""
